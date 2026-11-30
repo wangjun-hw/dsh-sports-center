@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Basketball and soccer">
+  <circle cx="13" cy="20" r="9.4" fill="#d4794a" />
+  <g stroke="#6d3a1f" stroke-width="1.3" fill="none" stroke-linecap="round">
+    <path d="M13 10.6v18.8" />
+    <path d="M3.8 20h18.4" />
+    <path d="M6.2 12.9c3.4 2.6 3.4 11.6 0 14.2" />
+    <path d="M19.8 12.9c-3.4 2.6-3.4 11.6 0 14.2" />
+  </g>
+  <circle cx="25" cy="13" r="7.2" fill="#f0f3f6" stroke="#465562" stroke-width="1.2" />
+  <path d="M25 9.2l3 2.2-1.1 3.5h-3.8L22 11.4z" fill="#465562" />
+  <g stroke="#465562" stroke-width="1" fill="none">
+    <path d="M25 9.2v-2" />
+    <path d="M28 11.4l1.9-.6" />
+    <path d="M26.9 15.1l1.2 1.6" />
+    <path d="M23.1 15.1l-1.2 1.6" />
+    <path d="M22 11.4l-1.9-.6" />
+  </g>
+</svg>

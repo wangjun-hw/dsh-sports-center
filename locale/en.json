@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sports center",
+    "description": "Schedules, Beijing start times, live scores, results, period scores, standings and win predictions for the NBA, CBA and the Premier League, LaLiga, Serie A, Bundesliga, Ligue 1 and Champions League. Opens from the score strip under the composer, and gives agents the sports_center tool. Reads public ESPN and CBA data through the Host with a short cache; the plugin itself stores nothing and sends no personal data."
+  }
+}
